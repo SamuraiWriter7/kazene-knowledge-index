@@ -1,0 +1,87 @@
+{
+  "index": "Kazene Knowledge Index",
+  "version": "0.1.0",
+  "description": "Registry of relationships between distributed knowledge assets.",
+  "relations": [
+    {
+      "id": "relation-001",
+      "source": "asset-001",
+      "target": "asset-003",
+      "type": "related_to",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "Beam-style AI and Reasoning Resource Governance share an emphasis on selective activation and controlled allocation of reasoning resources."
+    },
+    {
+      "id": "relation-002",
+      "source": "asset-001",
+      "target": "asset-007",
+      "type": "related_to",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "Both assets emphasize determining the reasoning direction before generating an answer."
+    },
+    {
+      "id": "relation-003",
+      "source": "asset-001",
+      "target": "asset-002",
+      "type": "complements",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "Beam-style AI focuses on question selection and activation, while QuestionTube focuses on question identity, provenance, and derivation."
+    },
+    {
+      "id": "relation-004",
+      "source": "asset-004",
+      "target": "asset-002",
+      "type": "complements",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "Dialogue Archive preserves dialogue records, while QuestionTube provides a structure for tracing questions and their derivation."
+    },
+    {
+      "id": "relation-005",
+      "source": "asset-005",
+      "target": "asset-004",
+      "type": "complements",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "RZIP provides a conceptual mechanism for preserving reusable reasoning skeletons, complementing the preservation of dialogue records."
+    },
+    {
+      "id": "relation-006",
+      "source": "asset-005",
+      "target": "asset-003",
+      "type": "complements",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "Reasoning reuse may reduce redundant computation, complementing reasoning resource governance."
+    },
+    {
+      "id": "relation-007",
+      "source": "asset-006",
+      "target": "asset-004",
+      "type": "related_to",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "Knowledge preservation and provenance may support the broader philosophy of knowledge integration and value circulation."
+    },
+    {
+      "id": "relation-008",
+      "source": "asset-007",
+      "target": "asset-003",
+      "type": "related_to",
+      "status": "proposed",
+      "proposed_by": "ai",
+      "evidence": [],
+      "description": "Reasoning order optimization and resource governance address complementary aspects of efficient reasoning."
+    }
+  ]
+}
