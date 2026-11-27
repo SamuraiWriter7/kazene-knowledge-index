@@ -1,0 +1,112 @@
+{
+  "index": "Kazene Knowledge Index",
+  "version": "0.1.0",
+  "description": "Registry of distributed knowledge assets.",
+  "assets": [
+    {
+      "id": "asset-001",
+      "title": "ビーム式AI不知火 ─ 問いをロックする新世代の対話スタイル",
+      "type": "article",
+      "platform": "note",
+      "url": "https://t.co/Io9zXKJKnv",
+      "published_at": null,
+      "language": "ja",
+      "concepts": [
+        "question-driven-ai",
+        "reasoning-control",
+        "selective-activation"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "asset-002",
+      "title": "QuestionTube",
+      "type": "repository",
+      "platform": "github",
+      "url": null,
+      "published_at": null,
+      "language": null,
+      "concepts": [
+        "question-provenance",
+        "knowledge-lineage",
+        "question-derivation"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "asset-003",
+      "title": "Reasoning Resource Governance",
+      "type": "repository",
+      "platform": "github",
+      "url": null,
+      "published_at": null,
+      "language": null,
+      "concepts": [
+        "reasoning-budget",
+        "resource-governance",
+        "boundary-control"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "asset-004",
+      "title": "Dialogue Archive",
+      "type": "repository",
+      "platform": "github",
+      "url": null,
+      "published_at": null,
+      "language": null,
+      "concepts": [
+        "dialogue-preservation",
+        "knowledge-provenance",
+        "shared-trace"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "asset-005",
+      "title": "RZIP",
+      "type": "repository",
+      "platform": "github",
+      "url": null,
+      "published_at": null,
+      "language": null,
+      "concepts": [
+        "reasoning-compression",
+        "reasoning-reuse",
+        "reasoning-memory"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "asset-006",
+      "title": "文殊OS × 印税OS──叡智と循環の文明プロトコル",
+      "type": "book",
+      "platform": "kdp",
+      "url": null,
+      "published_at": null,
+      "language": "ja",
+      "concepts": [
+        "knowledge-integration",
+        "value-circulation",
+        "civilization-os"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "asset-007",
+      "title": "AIは考えすぎているのか――推論の組み立て順序を問い直す",
+      "type": "article",
+      "platform": "hatena",
+      "url": null,
+      "published_at": null,
+      "language": "ja",
+      "concepts": [
+        "reasoning-order",
+        "question-driven-ai",
+        "reasoning-optimization"
+      ],
+      "visibility": "public"
+    }
+  ]
+}
